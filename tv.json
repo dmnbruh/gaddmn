@@ -4,6 +4,44 @@
     "READ_ME": "Interested in using our API? Contact us for more information.",
     "performance": 0.05374503135681152,
     "streams": [
+{
+      "category": "Combat Sports",
+      "id": 33,
+      "always_live": false,
+      "streams": [
+        {
+          "id": 33660,
+          "name": "Tyson Fury vs Anthony Joshua",
+          "tag": "Boxing",
+          "source_tag": "HD | Netflix",
+          "poster": "https://static.ppvservices.st/assets/thumb/07ff94f08cdbc070b983ac6c3ced953c-thumbnail.jpg",
+          "blurhash": "L8OM]I~W00_NIB-pX8%M.8-;xGw{",
+          "colors": [
+            "#e2dfd8",
+            "#545454"
+          ],
+          "uri_name": "tyson-fury-vs-anthony-joshua-33660",
+          "starts_at": 1797030000,
+          "ends_at": 1797058800,
+          "always_live": 0,
+          "locale": "en",
+          "category_name": "Combat Sports",
+          "iframe": "https://taifood-blog.asia/embed/tyson-fury-vs-anthony-joshua-33660",
+          "substreams": [
+            {
+              "id": 1033660,
+              "name": "Tyson Fury vs Anthony Joshua",
+              "tag": "Boxing",
+              "uri_name": "tyson-fury-vs-anthony-joshua-33660_540p",
+              "source_tag": "SD | Netflix",
+              "locale": "en",
+              "iframe": "https://taifood-blog.asia/embed/tyson-fury-vs-anthony-joshua-33660_540p"
+            }
+          ],
+          "viewers": "8461"
+        }
+      ]
+    },
         {
             "category": "American Football",
             "id": 26,
